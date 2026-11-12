@@ -11,13 +11,24 @@ Based in Warsaw, Poland.
 
 ## 🛠️ Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,postgres,docker,githubactions,git,react,ts)](https://skillicons.dev)
+<p>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,postgres,redis,sqlite,docker,githubactions,git,linux,bash&perline=12" alt="Technical skills" />
+</p>
 
-**ML & Data:** Python · pandas · scikit-learn · LightGBM · PyTorch · SQL
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
+</p>
 
-**LLM Engineering:** RAG · Embeddings · Hybrid Search · Reranking · Model Evaluation
+**ML & Data**: Python · pandas · NumPy · scikit-learn · LightGBM · PyTorch · SQL
 
-**Engineering & MLOps:** FastAPI · PostgreSQL · Docker · GitHub Actions · MLflow
+**AI Engineering**: LLMs · RAG · Embeddings · Vector Databases · FastAPI
+
+**MLOps & Infrastructure**: Docker · GitHub Actions · PostgreSQL · Model Monitoring
+
+**Quant & Research**: Time-Series Forecasting · Backtesting · Statistical Analysis
 
 ## 🚀 Selected Projects
 
