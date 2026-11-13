@@ -1,43 +1,51 @@
 
-# Hi, I'm Ivan 👋
+# Ivan Tomilo
 
-**Computer Science · AI & Data Science @ PJATK**
+Computer Science student specializing in **AI & Data Science at PJATK**, based in Warsaw, Poland.
 
-I'm interested in building reliable machine learning systems, from data pipelines and model evaluation to applications powered by LLMs.
+I build machine learning systems, data pipelines, and AI-powered applications, with a focus on practical engineering, rigorous evaluation, and reproducibility.
 
-My main areas of interest are **AI/ML Engineering, Data Science, and Quantitative Research**.
+My primary interests are **AI/ML Engineering, Data Science, and Quantitative Research**.
 
-Based in Warsaw, Poland.
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,postgres,redis,sqlite,docker,githubactions,git,linux,bash&perline=12" alt="Technical skills" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="28" height="28" alt="Python" title="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="28" height="28" alt="PyTorch" title="PyTorch"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="28" height="28" alt="scikit-learn" title="scikit-learn"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="28" height="28" alt="NumPy" title="NumPy"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="28" height="28" alt="pandas" title="pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="28" height="28" alt="Jupyter" title="Jupyter"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="28" height="28" alt="Matplotlib" title="Matplotlib"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" width="28" height="28" alt="FastAPI" title="FastAPI"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="28" height="28" alt="PostgreSQL" title="PostgreSQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="28" height="28" alt="Redis" title="Redis"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="28" height="28" alt="SQLite" title="SQLite"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="28" height="28" alt="Docker" title="Docker"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" width="28" height="28" alt="GitHub Actions" title="GitHub Actions"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="28" height="28" alt="Git" title="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" width="28" height="28" alt="Linux" title="Linux"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="28" height="28" alt="Bash" title="Bash"/>
 </p>
 
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="48" height="48" alt="Matplotlib" />
-</p>
+**ML & Data:** Python · pandas · NumPy · scikit-learn · LightGBM · PyTorch · SQL
 
-**ML & Data**: Python · pandas · NumPy · scikit-learn · LightGBM · PyTorch · SQL
+**AI Engineering:** LLMs · RAG · Embeddings · Hybrid Search · Vector Databases · FastAPI
 
-**AI Engineering**: LLMs · RAG · Embeddings · Vector Databases · FastAPI
+**MLOps & Infrastructure:** Docker · GitHub Actions · MLflow · PostgreSQL · Model Monitoring
 
-**MLOps & Infrastructure**: Docker · GitHub Actions · PostgreSQL · Model Monitoring
+**Quantitative Research:** Time-Series Forecasting · Backtesting · Statistical Analysis · Risk Modeling
 
-**Quant & Research**: Time-Series Forecasting · Backtesting · Statistical Analysis
-
-## 🚀 Selected Projects
+## Selected Projects
 
 ### [OrbitDiff](https://github.com/tomeelow/orbitDiff)
-Satellite imagery change detection using Sentinel-2 data. Built around reliable change identification, geospatial processing, and automated monitoring.
+
+Satellite imagery change detection using Sentinel-2 data. Built around geospatial processing, reliable change identification, and automated monitoring.
 
 `Python` `Geospatial` `Computer Vision` `FastAPI`
 
 ### [Electricity Load Forecasting](https://github.com/tomeelow/load-forecasting)
+
 End-to-end ML forecasting pipeline with automated training, model evaluation, monitoring, and benchmarking against Poland's grid operator.
 
 `LightGBM` `Time Series` `MLOps` `GitHub Actions`
@@ -45,24 +53,22 @@ End-to-end ML forecasting pipeline with automated training, model evaluation, mo
 [Live Dashboard](https://pl-load-forecast.streamlit.app)
 
 ### [Multilingual RAG](https://github.com/tomeelow/multilingual-rag)
+
 Cross-lingual retrieval-augmented generation for European legal documents with hybrid search, reranking, and source-grounded answers.
 
 `LLMs` `RAG` `Qdrant` `FastAPI`
 
 ### [Trend Following Lab](https://github.com/tomeelow/trend-following-lab)
+
 Interactive quantitative research project exploring trend-following strategies, backtesting methodology, risk metrics, and volatility forecasting.
 
 `Python` `Quant Research` `Statistics` `Streamlit`
 
 [Live App](https://trend-following-lab.streamlit.app)
 
-## 🔬 Current Interests
+## Research Interests
 
-- LLM reasoning, memory, and reliable AI agents
-- Machine learning evaluation and MLOps
+- LLM reasoning, long-term memory, and autonomous agents
+- Machine learning evaluation and reliable AI systems
 - Quantitative research and financial time series
 - Statistical modeling and experimentation
-
-## 🤝 Connect
-
-[LinkedIn](https://www.linkedin.com/in/ivan-tomilo)
