@@ -58,13 +58,13 @@ Cross-lingual retrieval-augmented generation for European legal documents with h
 
 `LLMs` `RAG` `Qdrant` `FastAPI`
 
-### [Trend Following Lab](https://github.com/tomeelow/trend-following-lab)
+### [Pit Wall](https://github.com/tomeelow/pit-wall)
 
-Interactive quantitative research project exploring trend-following strategies, backtesting methodology, risk metrics, and volatility forecasting.
+Formula 1 strategy simulator that re-runs real races thousands of times in the browser to test pit-stop what-ifs. Built on Bayesian tyre and safety-car models that are refitted after every race weekend and checked against real results.
 
-`Python` `Quant Research` `Statistics` `Streamlit`
+`Bayesian Modeling` `Monte Carlo` `PyMC` `React`
 
-[Live App](https://trend-following-lab.streamlit.app)
+[Live App](https://tomeelow.github.io/pit-wall/)
 
 ## Research Interests
 
